@@ -3,7 +3,7 @@
 **Course:** CMPG 325 — Advanced Networking  
 **Assignment:** Wireless Security (WPA2-PSK Hardening; Enterprise Optional Extension)  
 **Tool:** Cisco Packet Tracer  
-**Student:** [Your Name]  
+**Student:** KJ MASEKE  
 
 ---
 
@@ -45,7 +45,7 @@ The network is built with **scalability in mind**, accommodating an expected **4
 ## Network Design
 
 ### Topology
-![Network Topology](docs/topology-diagram.png)
+![Network Topology](docs/topology-diagram.png) Under the topology folder
 
 ### Design Decisions
 
